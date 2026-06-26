@@ -1,0 +1,174 @@
+.custom-board-configurator-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.custom-board-configurator-section {
+  margin-bottom: 20px;
+}
+.custom-board-configurator-section-inner {
+  padding: 12px 0;
+}
+.custom-board-configurator-section-inner h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.custom-board-configurator-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.custom-board-configurator-field label {
+  min-width: 160px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.custom-board-configurator-field input,
+.custom-board-configurator-field select {
+  flex: 1;
+}
+.custom-board-configurator-select {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid var(--border, #d0d0d0);
+  border-radius: 6px;
+  background: var(--background, #fff);
+  color: var(--foreground, #000);
+  font-size: 13px;
+}
+.custom-board-configurator-env-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+.custom-board-configurator-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 16px;
+}
+.custom-board-configurator-actions-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.custom-board-configurator-btn-save {
+  min-width: 150px;
+}
+.custom-board-configurator-muted {
+  font-size: 13px;
+  color: var(--muted-foreground, #888);
+  font-style: italic;
+}
+.custom-board-configurator-new-board {
+  padding: 20px 0;
+}
+.custom-board-configurator-new-board h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+.custom-board-configurator-error {
+  color: var(--destructive, #e00);
+  font-size: 13px;
+  margin: 4px 0;
+}
+.custom-board-configurator-board-list {
+  margin-bottom: 16px;
+}
+.custom-board-configurator-board-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.custom-board-configurator-board-search {
+  flex: 1;
+  max-width: 260px;
+  padding: 6px 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+  color: #000;
+  outline: none;
+}
+.custom-board-configurator-board-search:focus {
+  border-color: #0066cc;
+}
+.custom-board-configurator-board-search:focus {
+  border-color: var(--primary, #0066cc);
+}
+.custom-board-configurator-board-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 4px 2px 8px 2px;
+}
+.custom-board-configurator-board-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  border: 1px solid var(--border, #d0d0d0);
+  border-left: 3px solid var(--border, #d0d0d0);
+  border-radius: 8px;
+  background: var(--background, #fff);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-width: 140px;
+  text-align: left;
+  font-family: inherit;
+  position: relative;
+}
+.custom-board-configurator-board-card.has-color {
+  border-left-width: 4px;
+}
+.custom-board-configurator-board-card-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+.custom-board-configurator-board-card:hover {
+  border-color: var(--primary, #0066cc);
+  background: var(--accent, #f0f5ff);
+}
+.custom-board-configurator-board-card.active {
+  border-color: var(--primary, #0066cc);
+  background: var(--accent, #e8f0fe);
+  box-shadow: 0 0 0 1px var(--primary, #0066cc);
+}
+.custom-board-configurator-board-card-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground, #000);
+}
+.custom-board-configurator-board-card-slug {
+  font-size: 11px;
+  color: var(--muted-foreground, #888);
+}
+.custom-board-configurator-board-card-check {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  font-size: 12px;
+  color: var(--primary, #0066cc);
+}
+.custom-board-configurator-board-title {
+  margin: 8px 0 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground, #000);
+}
+.custom-board-configurator-selected-label {
+  font-size: 12px;
+  color: var(--muted-foreground, #888);
+  margin-left: 8px;
+  white-space: nowrap;
+}

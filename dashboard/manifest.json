@@ -1,0 +1,15 @@
+{
+  "name": "custom-board-configurator",
+  "label": "Custom Board Configurator",
+  "description": "Configure board-level settings (working directory, git remote, default branch, skills, automation) and enforce per-board working-directory isolation",
+  "icon": "Settings",
+  "version": "1.1.0",
+  "tab": {
+    "path": "/custom-board-configurator",
+    "position": "after:kanban"
+  },
+  "slots": [],
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "plugin_api.py"
+}

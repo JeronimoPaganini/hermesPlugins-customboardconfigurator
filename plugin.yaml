@@ -1,0 +1,8 @@
+name: custom-board-configurator
+kind: standalone
+version: "1.1.0"
+description: "Per-board configuration UI (working directory, git remote, default branch, skills, automation) with strict working-directory isolation between boards"
+author: "Hermes Plugin Developer"
+provides_hooks:
+  - pre_llm_call
+  - pre_tool_call
