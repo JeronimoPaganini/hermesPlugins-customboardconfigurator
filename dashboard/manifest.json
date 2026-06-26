@@ -3,7 +3,7 @@
   "label": "Custom Board Configurator",
   "description": "Configure board-level settings (working directory, git remote, default branch, skills, automation) and enforce per-board working-directory isolation",
   "icon": "Settings",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "tab": {
     "path": "/custom-board-configurator",
     "position": "after:kanban"

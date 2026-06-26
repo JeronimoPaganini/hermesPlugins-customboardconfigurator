@@ -1,6 +1,6 @@
 # Custom Board Configurator Plugin for Hermes Agent
 
-**Version 1.1.0** · Compatible with **Hermes Agent v0.17.0 (`v2026.6.19`)** and the 0.15.x / 0.16.x line.
+**Version 1.0.0** · Compatible with **Hermes Agent v0.17.0 (`v2026.6.19`)** and the 0.15.x / 0.16.x line.
 
 A **pure plugin** — zero modifications to Hermes Agent source code. Safe to install, survives Hermes updates.
 
