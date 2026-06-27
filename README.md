@@ -30,8 +30,8 @@ touching any other board's directory.
 ## Quick start
 
 ```bash
-git clone http://192.168.55.109/hermesplugins/cusstomboardconfigurator.git
-cd cusstomboardconfigurator
+git clone http://192.168.55.109/hermesplugins/customboardconfigurator.git
+cd customboardconfigurator
 ./install.sh           # installs into ~/.hermes/plugins/, disables old kanban-config, enables this
 hermes gateway restart # pick up the new dashboard tab
 ```
